@@ -13,3 +13,5 @@ body.report-open>header,body.report-open>main{display:none}
 
 /* Eksik malzeme adedi ve arıza süzgeci */
 .invrow{flex-wrap:wrap}.qty-label{display:flex!important;align-items:center;justify-content:flex-end;gap:8px;width:100%;margin:2px 0 5px!important;font-size:12px!important;color:#445a66}.qty-label .missing-qty{width:88px;min-width:0;padding:6px!important;margin:0!important;text-align:center}.summary-table td{overflow-wrap:anywhere}
+
+#tabForm{background:var(--accent);color:white;border-radius:9px 9px 0 0}#tabForm[aria-selected=true]{background:#d9eeea;color:var(--ink)}#formView{scroll-margin-top:12px}
